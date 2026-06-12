@@ -1,0 +1,7 @@
+{
+  "name": "preview-smoke",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": { "dev": "node server.js" },
+  "devDependencies": { "react": "19.0.0", "@testing-library/react": "15.0.7" }
+}
